@@ -61,6 +61,19 @@ make check
 
 Every setting and its default is listed in [Configuration](Configuration).
 
+## Make It Yours
+
+Starting a new app from this repository? In `.env`:
+
+```dotenv
+SITE_NAME="Acme Inventory"
+BRAND_COLOR=emerald
+```
+
+`BRAND_COLOR` takes any Tailwind color name, a quoted hex color, or a hue.
+For a complete look, save a theme from any Tailwind / shadcn/ui theme generator as `theme.css` in the project root.
+The site, the admin, and email all follow it. See [Design System](Design-System).
+
 ## Next Step
 
 Follow [Extending the Boilerplate](Extending-the-Boilerplate) to build and test a complete Django module.
